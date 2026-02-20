@@ -19,11 +19,15 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.modifier.modifierLocalOf
 import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import me.alejandromoreno.tallergitgithubapp.ui.theme.TallerGitGithubAppTheme
 
 class MainActivity : ComponentActivity() {
@@ -56,7 +60,27 @@ fun MiApp(){
                 .size(120.dp)
                 .clip(CircleShape),
             contentScale = ContentScale.Crop
+        )
+        Text(
+            text = "Gustavo Fring",
+            fontSize = 20.sp,
+            color = Color.Black,
+            fontWeight = FontWeight.Bold,
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(
+                    top = 20.dp,
+                    bottom = 2.dp,
+                    start = 1.dp,
+                    end = 1.dp
+                ),
+            textAlign = TextAlign.Center
+        )
 
+        Text(
+            text = "Empresario",
+            fontSize = 15.sp,
+            color = Color.Blue
         )
     }
 }
